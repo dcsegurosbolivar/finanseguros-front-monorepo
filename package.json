@@ -3,10 +3,14 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "start:client": "ng serve finanseguros-client --port 4200",
+    "start:intermediary": "ng serve finanseguros-intermediary --port 4201",
+    "build:client": "ng build finanseguros-client",
+    "build:intermediary": "ng build finanseguros-intermediary",
+    "watch:client": "ng build finanseguros-client --watch --configuration development",
+    "watch:intermediary": "ng build finanseguros-intermediary --watch --configuration development",
+    "test:client": "ng test finanseguros-client",
+    "test:intermediary": "ng test finanseguros-intermediary"
   },
   "private": true,
   "dependencies": {
