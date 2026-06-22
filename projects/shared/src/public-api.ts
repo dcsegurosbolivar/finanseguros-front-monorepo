@@ -1,6 +1,8 @@
 /*
  * Public API Surface of shared
  */
-
-export * from './lib/shared.service';
-export * from './lib/shared.component';
+export * from './lib/util';
+export * from './lib/services';
+export * from './lib/models/financing';
+export * from './lib/config/api.config';
+export * from './lib/constants/api-endpoint.constants';

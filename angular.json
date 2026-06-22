@@ -20,9 +20,7 @@
             "outputPath": "dist/finanseguros-client",
             "index": "projects/finanseguros-client/src/index.html",
             "browser": "projects/finanseguros-client/src/main.ts",
-            "polyfills": [
-              "zone.js"
-            ],
+            "polyfills": ["zone.js"],
             "tsConfig": "projects/finanseguros-client/tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -32,6 +30,7 @@
               }
             ],
             "styles": [
+              "node_modules/@seguros-bolivar/ui-bundle/dist/sb-ui-seguros-bolivar-light.min.css",
               "projects/finanseguros-client/src/styles.scss"
             ],
             "scripts": []
@@ -78,10 +77,7 @@
         "test": {
           "builder": "@angular-devkit/build-angular:karma",
           "options": {
-            "polyfills": [
-              "zone.js",
-              "zone.js/testing"
-            ],
+            "polyfills": ["zone.js", "zone.js/testing"],
             "tsConfig": "projects/finanseguros-client/tsconfig.spec.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -90,9 +86,7 @@
                 "input": "projects/finanseguros-client/public"
               }
             ],
-            "styles": [
-              "projects/finanseguros-client/src/styles.scss"
-            ],
+            "styles": ["projects/finanseguros-client/src/styles.scss"],
             "scripts": []
           }
         }
@@ -123,10 +117,7 @@
           "builder": "@angular-devkit/build-angular:karma",
           "options": {
             "tsConfig": "projects/shared/tsconfig.spec.json",
-            "polyfills": [
-              "zone.js",
-              "zone.js/testing"
-            ]
+            "polyfills": ["zone.js", "zone.js/testing"]
           }
         }
       }
@@ -148,9 +139,7 @@
             "outputPath": "dist/finanseguros-intermediary",
             "index": "projects/finanseguros-intermediary/src/index.html",
             "browser": "projects/finanseguros-intermediary/src/main.ts",
-            "polyfills": [
-              "zone.js"
-            ],
+            "polyfills": ["zone.js"],
             "tsConfig": "projects/finanseguros-intermediary/tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -160,6 +149,7 @@
               }
             ],
             "styles": [
+              "node_modules/@seguros-bolivar/ui-bundle/dist/sb-ui-seguros-bolivar.min.css",
               "projects/finanseguros-intermediary/src/styles.scss"
             ],
             "scripts": []
@@ -206,10 +196,7 @@
         "test": {
           "builder": "@angular-devkit/build-angular:karma",
           "options": {
-            "polyfills": [
-              "zone.js",
-              "zone.js/testing"
-            ],
+            "polyfills": ["zone.js", "zone.js/testing"],
             "tsConfig": "projects/finanseguros-intermediary/tsconfig.spec.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -218,9 +205,7 @@
                 "input": "projects/finanseguros-intermediary/public"
               }
             ],
-            "styles": [
-              "projects/finanseguros-intermediary/src/styles.scss"
-            ],
+            "styles": ["projects/finanseguros-intermediary/src/styles.scss"],
             "scripts": []
           }
         }

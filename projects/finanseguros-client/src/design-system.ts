@@ -1,0 +1,1 @@
+import '@seguros-bolivar/ui-bundle/dist/sb-ui-components.min.js';
