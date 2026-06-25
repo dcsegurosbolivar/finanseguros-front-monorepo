@@ -1,4 +1,5 @@
 import { Component, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
+import { FinancingTermsResponse } from '@shared/models';
 import { FinancingTermsService } from '@shared/services';
 
 @Component({
@@ -10,6 +11,8 @@ import { FinancingTermsService } from '@shared/services';
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
 })
 export class MuricComponent {
+  financingTerms?: FinancingTermsResponse;
+
   constructor(private readonly finansingTermsService: FinancingTermsService) {}
 
   getConditions() {
@@ -23,6 +26,7 @@ export class MuricComponent {
       })
       .subscribe({
         next: (response) => {
+          this.financingTerms = response;
           console.log('Respuesta API:', response);
         },
         error: (error) => {

@@ -9,7 +9,10 @@
     label="Small"
   ></sb-ui-datepicker>
 
-  <button class="sb-ui-button sb-ui-button--primary sb-ui-button--fill" (click)="getConditions()">
+  <button
+    class="sb-ui-button sb-ui-button--primary sb-ui-button--fill"
+    (click)="getConditions()"
+  >
     Continuar
   </button>
 
@@ -19,3 +22,15 @@
     <option>Prueba</option>
   </select>
 </div>
+
+@if (financingTerms) {
+  <p>
+    Línea:
+    {{ financingTerms.condiciones[0].descLinea }}
+  </p>
+
+  <p>
+    Tasa:
+    {{ financingTerms.condiciones[0].valorTasa }}
+  </p>
+}
